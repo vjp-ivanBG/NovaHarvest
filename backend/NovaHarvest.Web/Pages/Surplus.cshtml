@@ -1,0 +1,23 @@
+
+@page
+@model NovaHarvest.Web.Pages.SurplusModel
+@{
+    ViewData["Title"] = "Excedente destacado";
+}
+
+<section>
+    <h1>Excedente destacado</h1>
+
+    <p>Producto: @Model.Surplus.Product</p>
+    <p>Productor: @Model.Surplus.Producer</p>
+    <p>Localidad: @Model.Surplus.Village</p>
+    <p>Fecha de cosecha: @Model.Surplus.HarvestDate.ToString("dd/MM/yyyy")</p>
+    <p>Precio de excedente: @Model.SurplusPrice.ToString("C")</p>
+    <p>Kilos disponibles: @Model.RemainingKg, @Model.FullBoxes cajas de 5 kg y @Model.LooseKg kg sueltos</p>
+    <p>Valor del excedente: @Model.SurplusValue.ToString("C")</p>
+    <p class="@(Model.IsUrgent ? "urgent" : null)">Días para consumirlo: @Model.DaysToConsume</p>
+    <p>Estado: @Model.StockStatus</p>
+    <p>Nota del productor: @Model.ProducerNote</p>
+
+    <button disabled="@(Model.IsSoldOut ? "disabled" : null)">Reservar excedente</button>
+</section>
