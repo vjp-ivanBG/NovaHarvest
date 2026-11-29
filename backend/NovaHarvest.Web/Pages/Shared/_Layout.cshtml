@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#8e1b2f">
     <title>@ViewData["Title"] - NovaHarvest</title>
     <link rel="stylesheet" href="~/css/site.css" />
 </head>
@@ -27,7 +28,9 @@
     </main>
 
     <footer>
-        NovaHarvest · IES Valle del Jerte · @DateTime.Now.Year
+    NovaHarvest · IES Valle del Jerte · @DateTime.Now.Year
+    <br>
+    Entorno: @Environment.GetEnvironmentVariable("ASPNETCORE_ENVIRONMENT")
     </footer>
 </body>
 </html>

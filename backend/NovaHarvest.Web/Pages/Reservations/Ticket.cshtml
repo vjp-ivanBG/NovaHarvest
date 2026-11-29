@@ -1,0 +1,22 @@
+@page "/ticket"
+@{
+    Layout = null;
+    var fecha = DateTime.Now.ToString("dd/MM/yyyy HH:mm");
+}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Justificante de reserva</title>
+</head>
+<body data-copy="cliente">
+    <h1>Justificante de reserva</h1>
+
+    <p>Reserva: RES-0001</p>
+    <p>Producto: Cereza Picota</p>
+    <p>Kilos: 20</p>
+    <p>Recogida: Cooperativa del Valle del Jerte</p>
+    <p>Generado el @fecha</p>
+</body>
+</html>

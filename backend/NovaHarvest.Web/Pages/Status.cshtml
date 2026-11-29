@@ -1,18 +1,15 @@
-
 @page
+@model NovaHarvest.Web.Pages.StatusModel
 @{
     ViewData["Title"] = "Estado del servidor";
-    var fecha = DateTime.Now.ToString("dd/MM/yyyy HH:mm:ss");
 }
 
 <section>
     <h1>Estado del servidor</h1>
 
-    <p>
-        <strong>Fecha y hora del servidor:</strong> @fecha
-    </p>
+    <p><strong>Fecha y hora del servidor:</strong> @Model.ServerTime.ToString("dd/MM/yyyy HH:mm:ss")</p>
 
-    <p>
-        Página generada por ASP.NET Core (Kestrel).
-    </p>
+    <p><strong>Visitas recibidas:</strong> @Model.VisitCount</p>
+
+    <p><strong>Servidor:</strong> @Model.ContainerId</p>
 </section>
