@@ -1,0 +1,33 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"] - NovaHarvest</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <img src="~/img/logo.png" alt="Logotipo de NovaHarvest">
+            <strong>NovaHarvest</strong>
+        </div>
+
+        <nav>
+            <a asp-page="/Index">Inicio</a>
+            <a asp-page="/About">Acerca de</a>
+            <a asp-page="/Status">Estado</a>
+            <a asp-page="/Surplus">Excedentes</a>
+        </nav>
+    </header>
+
+    <main>
+        @RenderBody()
+    </main>
+
+    <footer>
+        NovaHarvest · IES Valle del Jerte · @DateTime.Now.Year
+    </footer>
+</body>
+</html>
